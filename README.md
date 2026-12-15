@@ -2,7 +2,7 @@
 
 **Observe, Reason, Verify & Execute Intelligence**
 
-Autonomous AI Backend Reliability & Incident Response Platform.
+Autonomous AI Backend Reliability & Incident Response Platform..
 
 ORVIX continuously monitors backend systems, detects abnormal behavior,
 investigates probable root causes, retrieves approved remediation
